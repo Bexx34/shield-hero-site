@@ -1,0 +1,154 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shield Hero Fan Site</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #0b132b, #1c2541);
+      color: #fff;
+    }
+
+    header {
+      background: #0b132b;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #3a86ff;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #3a86ff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #3a86ff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: url('https://images.unsplash.com/photo-1520975922203-bb1c9e9c5f0b') center/cover no-repeat;
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    .section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1c2541;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0b132b;
+      border-top: 2px solid #3a86ff;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #3a86ff;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #265df2;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>The Shield Hero</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#characters">Characters</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Rise of the Shield Hero</h2>
+  <p>Defend, Adapt, Overcome.</p>
+  <button onclick="showMessage()">Join the Journey</button>
+</section>
+
+<section id="characters" class="section">
+  <h2>Characters</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Naofumi</h3>
+      <p>The Shield Hero, known for his resilience and growth.</p>
+    </div>
+    <div class="card">
+      <h3>Raphtalia</h3>
+      <p>A loyal companion and skilled sword fighter.</p>
+    </div>
+    <div class="card">
+      <h3>Filo</h3>
+      <p>A powerful and cheerful Filolial.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About</h2>
+  <p>This fan-made website is inspired by the legendary story of the Shield Hero and his journey through a hostile world.</p>
+</section>
+
+<footer>
+  <p>© 2026 Shield Hero Fan Site</p>
+</footer>
+
+<script>
+  function showMessage() {
+    alert("You are now part of the Shield Hero's journey!");
+  }
+</script>
+
+</body>
+</html>
